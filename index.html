@@ -1572,7 +1572,6 @@
             <li><a href="#olaf-the-lunatic" data-project="olaf-the-lunatic">Olaf, the Lunatic</a></li>
             <li><a href="#recursion" data-project="recursion">Recursion</a></li>
             <li><a href="#envoys" data-project="envoys">Envoys</a></li>
-            <li><a href="#reefbreaker-bay" data-project="reefbreaker-bay">Reefbreaker Bay</a></li>
             <li><a href="#rospo" data-project="rospo">Rospo</a></li>
           </ul>
         </div>
@@ -1642,18 +1641,6 @@
             <div class="tile-text">
               <h2 class="tile-title">Envoys</h2>
               <p class="tile-meta">Feature Film — 65 min — 2026</p>
-            </div>
-          </a>
-
-          <a class="tile tile-has-media" href="#reefbreaker-bay" aria-label="Reefbreaker Bay (working title) — Work in progress">
-            <div class="tile-hero" aria-hidden="true"></div>
-            <img class="tile-poster" src="assets/posters/reefbreaker_web_poster.jpg" alt="" aria-hidden="true">
-            <video class="tile-video" src="assets/videos/reefbreaker_web.mp4"
-                   muted loop playsinline preload="metadata" aria-hidden="true"></video>
-            <div class="tile-scrim" aria-hidden="true"></div>
-            <div class="tile-text">
-              <h2 class="tile-title">Reefbreaker Bay <span style="font-weight:400;font-size:0.62em;color:rgba(232,226,212,0.7);letter-spacing:0.02em;">(working title)</span></h2>
-              <p class="tile-meta">Work in progress</p>
             </div>
           </a>
 
@@ -2235,20 +2222,6 @@
 
       </section>
 
-      <!-- ENSEMBLE COMEDY SUBPAGE -->
-      <section class="view" id="view-reefbreaker-bay" aria-labelledby="rb-head">
-
-        <header class="subpage-head">
-          <h1 class="subpage-title" id="rb-head">Reefbreaker Bay <span style="font-weight:400;font-size:0.4em;color:var(--ink-muted);letter-spacing:0.02em;vertical-align:middle;">(working title)</span></h1>
-          <p class="subpage-meta">Ensemble Comedy — Format TBD</p>
-        </header>
-
-        <div class="subpage-media-slot" aria-label="Primary media — Reefbreaker Bay visual">
-          <img src="assets/reefbreaker/Under_construction.png" alt="Reefbreaker Bay — under construction" style="width:100%;height:100%;object-fit:cover;display:block;">
-        </div>
-
-      </section>
-
       <!-- ROSPO SUBPAGE -->
       <section class="view" id="view-rospo" aria-labelledby="rospo-head">
 
@@ -2396,7 +2369,6 @@
       about:               document.getElementById('view-about'),
       envoys:              document.getElementById('view-envoys'),
       'recursion': document.getElementById('view-recursion'),
-      'reefbreaker-bay':   document.getElementById('view-reefbreaker-bay'),
       rospo:               document.getElementById('view-rospo'),
     };
     const catButtons = document.querySelectorAll('.nav-cat[data-view]');
@@ -2408,7 +2380,6 @@
       'olaf-the-lunatic': 'olaf-the-lunatic',
       'envoys':              'envoys',
       'recursion':   'recursion',
-      'reefbreaker-bay':     'reefbreaker-bay',
       'rospo':               'rospo',
     };
     // Subpage view id -> which top-level category should look active.
@@ -2418,7 +2389,6 @@
       'marble-lake': 'ai',
       'envoys':              'work',
       'recursion':   'work',
-      'reefbreaker-bay':     'work',
       'rospo':               'work',
     };
 
@@ -2538,7 +2508,6 @@
       'olaf-the-lunatic': 'olaf-the-lunatic',
       'envoys':              'envoys',
       'recursion':   'recursion',
-      'reefbreaker-bay':     'reefbreaker-bay',
       'rospo':               'rospo',
     };
     projectLinks.forEach(a => {
